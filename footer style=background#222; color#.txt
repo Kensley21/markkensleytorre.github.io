@@ -1,0 +1,28 @@
+<footer style="background:#222; color:#fff; padding:20px 0; text-align:center;">
+    <!-- Footer container -->
+    <div style="max-width:1200px; margin:auto;">
+
+        <!-- Company / Website Name -->
+        <h3>My Card Game Website</h3>
+
+        <!-- Navigation Links -->
+        <nav>
+            <a href="#" style="color:#fff; margin:0 10px; text-decoration:none;">Home</a>
+            <a href="#" style="color:#fff; margin:0 10px; text-decoration:none;">About</a>
+            <a href="#" style="color:#fff; margin:0 10px; text-decoration:none;">Games</a>
+            <a href="#" style="color:#fff; margin:0 10px; text-decoration:none;">Contact</a>
+        </nav>
+
+        <!-- Social Media Links -->
+        <div style="margin-top:10px;">
+            <a href="#" style="color:#fff; margin:0 8px;">Facebook</a>
+            <a href="#" style="color:#fff; margin:0 8px;">Twitter</a>
+            <a href="#" style="color:#fff; margin:0 8px;">Instagram</a>
+        </div>
+
+        <!-- Copyright -->
+        <p style="margin-top:15px; font-size:14px;">
+            © 2025 My Card Game Website. All Rights Reserved.
+        </p>
+    </div>
+</footer> 
